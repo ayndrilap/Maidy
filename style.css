@@ -1,5 +1,5 @@
 p{
-  color: #b50741;
+  color: #940434;
 }
 
 body{
@@ -34,9 +34,12 @@ body{
   box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
 }
 
-
-
-
+.resume {
+  height: fit-content;
+  width: fit-content;
+  border-image: fill;
+  box-shadow: #dddddd;
+}
 
 
 

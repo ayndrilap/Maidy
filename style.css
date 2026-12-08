@@ -2,6 +2,11 @@ p{
   color: #940434;
 }
 
+h2{
+  color: #88032f;
+  padding: 1cm;
+}
+
 body{
     background-image: url("Ladybug.jpg");
     background-repeat: auto;
@@ -34,12 +39,7 @@ body{
   box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
 }
 
-.resume {
-  height: fit-content;
-  width: fit-content;
-  border-image: fill;
-  box-shadow: #dddddd;
-}
+
 
 
 

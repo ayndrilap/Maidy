@@ -59,6 +59,15 @@ body{
   text-align: center;
 }
 
+.bio-pic img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #ffbcd5;
+  object-fit: cover;
+}
+
+
 
 
 .bio-text h1 {
